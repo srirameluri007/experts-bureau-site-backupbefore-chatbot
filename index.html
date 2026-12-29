@@ -247,7 +247,34 @@
     </div>
   </section>
 
-  <section id="industries" class="industries">
+  <section id="sample-work" class="sample-work" aria-label="Sample resume work">
+      <style>
+        .sample-work{background:var(--paper-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:72px 0}
+        .sample-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+        .sample-card{--accent:var(--navy);background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 26px;position:relative;overflow:hidden}
+        .sample-card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--accent)}
+        .sample-badge{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+        .sample-card h3{font-size:24px;margin:16px 0 2px}
+        .sample-role{color:var(--accent);font-weight:600;margin:0 0 8px}
+        .sample-card h4{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--line);padding-bottom:6px;margin:18px 0 10px}
+        .blur-lines{filter:blur(3px);opacity:.55;user-select:none}
+        .blur-lines i{display:block;height:8px;border-radius:999px;background:linear-gradient(90deg,#b9c6d8,#dbe4f0);margin:8px 0}
+        .sample-note{color:var(--ink-soft);font-size:14px;margin-top:20px}
+        @media(max-width:900px){.sample-grid{grid-template-columns:1fr 1fr}}
+        @media(max-width:600px){.sample-grid{grid-template-columns:1fr}.sample-work{padding:52px 0}}
+      </style>
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Sample Work · Delivered Results</div><h2>Resume samples, polished and presentation-ready.</h2></div><p>A preview of the structure and finish behind our resume writing. Headings are shown; details are blurred for privacy.</p></div>
+        <div class="sample-grid">
+          <article class="sample-card"><span class="sample-badge">Sample Work</span><h3>Sriram Eluri</h3><p class="sample-role">Senior DevOps Engineer</p><h4>Professional Summary</h4><div class="blur-lines" aria-hidden="true"><i style="width:94%"></i><i style="width:86%"></i><i style="width:64%"></i></div><h4>Core Skills</h4><div class="blur-lines" aria-hidden="true"><i style="width:88%"></i><i style="width:72%"></i></div><h4>Professional Experience</h4><div class="blur-lines" aria-hidden="true"><i style="width:96%"></i><i style="width:82%"></i><i style="width:90%"></i><i style="width:58%"></i></div><h4>Education</h4><div class="blur-lines" aria-hidden="true"><i style="width:70%"></i></div></article>
+          <article class="sample-card" style="--accent:var(--gold)"><span class="sample-badge">Sample Work</span><h3>Tabbusum Maleha</h3><p class="sample-role">Talent Acquisition Specialist</p><h4>Professional Summary</h4><div class="blur-lines" aria-hidden="true"><i style="width:90%"></i><i style="width:84%"></i><i style="width:60%"></i></div><h4>Core Competencies</h4><div class="blur-lines" aria-hidden="true"><i style="width:86%"></i><i style="width:74%"></i></div><h4>Professional Experience</h4><div class="blur-lines" aria-hidden="true"><i style="width:94%"></i><i style="width:80%"></i><i style="width:88%"></i><i style="width:54%"></i></div><h4>Education</h4><div class="blur-lines" aria-hidden="true"><i style="width:68%"></i></div></article>
+          <article class="sample-card" style="--accent:var(--navy-deep)"><span class="sample-badge">Sample Work</span><h3>Teja Suragani</h3><p class="sample-role">Data Analyst</p><h4>Professional Summary</h4><div class="blur-lines" aria-hidden="true"><i style="width:92%"></i><i style="width:80%"></i><i style="width:66%"></i></div><h4>Technical Skills</h4><div class="blur-lines" aria-hidden="true"><i style="width:88%"></i><i style="width:76%"></i></div><h4>Professional Experience</h4><div class="blur-lines" aria-hidden="true"><i style="width:95%"></i><i style="width:84%"></i><i style="width:89%"></i><i style="width:56%"></i></div><h4>Education</h4><div class="blur-lines" aria-hidden="true"><i style="width:72%"></i></div></article>
+        </div>
+        <p class="sample-note">Delivered Results: sample previews only — no personal details are shown.</p>
+      </div>
+    </section>
+
+    <section id="industries" class="industries">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Industries We Serve</div>
